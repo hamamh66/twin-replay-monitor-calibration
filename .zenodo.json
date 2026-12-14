@@ -1,0 +1,21 @@
+{
+  "title": "Threshold calibration and security monitor selection in digital twin replay of water networks",
+  "upload_type": "software",
+  "description": "Fully reproducible implementation of a paired digital-twin replay study on the EPANET Net3 water distribution network, measuring how alarm-threshold calibration changes security monitor selection under a false-alarm budget.",
+  "creators": [
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton",
+      "orcid": "0000-0002-5320-1012"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "digital twin",
+    "security monitoring",
+    "water distribution networks",
+    "threshold calibration",
+    "EPANET",
+    "WNTR"
+  ]
+}

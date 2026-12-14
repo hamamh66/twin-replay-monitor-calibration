@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Threshold calibration and security monitor selection in digital twin replay of water networks"
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+    affiliation: "Université de Moncton"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/hamamh66/twin-replay-monitor-calibration"
+keywords: [digital twin, security monitoring, water distribution networks, threshold calibration, EPANET, WNTR]
